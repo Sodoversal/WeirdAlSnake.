@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+<link rel="icon" href="assets/images/apple.png" type="image/png" />
+<title>Hi, Alan!</title>
+</head>
+<body>
+  <div id="top-controls">
+    <button id="mute-btn" type="button" aria-label="Mute sound" aria-pressed="false">🔊</button>
+    <button id="pause-btn" type="button" aria-label="Pause game" aria-pressed="false">⏸️</button>
+  </div>
+
+  <div id="board-wrap">
+    <canvas id="game-canvas" width="720" height="720" role="img"
+            aria-label="Game board. Use arrow keys, WASD, swipe, or the on-screen buttons to steer."></canvas>
+
+    <div id="gameover-screen" role="dialog" aria-label="Game over" hidden>
+      <span id="gameover-emoji">💥</span>
+    </div>
+
+    <video id="cheat-video" src="assets/video/sa.mp4" playsinline preload="auto" hidden></video>
+  </div>
+
+  <nav id="touch-controls" aria-label="Touch controls">
+    <button type="button" data-dir="up" aria-label="Move up">▲</button>
+    <button type="button" data-dir="left" aria-label="Move left">◀</button>
+    <button type="button" id="dpad-play" aria-label="Play or pause">▶</button>
+    <button type="button" data-dir="right" aria-label="Move right">▶</button>
+    <button type="button" data-dir="down" aria-label="Move down">▼</button>
+  </nav>
+
+  <script src="js/audio.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>
